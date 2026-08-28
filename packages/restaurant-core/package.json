@@ -1,0 +1,14 @@
+{
+  "name": "@locallift/restaurant-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.tsx",
+    "./styles.css": "./src/styles.css"
+  },
+  "dependencies": {
+    "@locallift/ui": "workspace:*",
+    "react": "19.2.8"
+  }
+}
